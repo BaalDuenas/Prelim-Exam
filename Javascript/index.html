@@ -1,0 +1,53 @@
+<!-- Andrei Lawrence Bael | Student ID: 23-0397-955 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Records</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>Student Records</h1>
+    <p class="subtitle">
+        Andrei Lawrence Bael | Student ID: 23-0397-955
+    </p>
+
+    <table id="studentTable">
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Lab 1</th>
+                <th>Lab 2</th>
+                <th>Lab 3</th>
+                <th>Prelim Exam</th>
+                <th>Attendance</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <form class="form" onsubmit="event.preventDefault(); addStudent();">
+        <input id="idInput" placeholder="Student ID">
+        <input id="firstInput" placeholder="First Name">
+        <input id="lastInput" placeholder="Last Name">
+        <input id="lab1Input" placeholder="Lab 1">
+        <input id="lab2Input" placeholder="Lab 2">
+        <input id="lab3Input" placeholder="Lab 3">
+        <input id="prelimInput" placeholder="Prelim Exam">
+        <input id="attendanceInput" placeholder="Attendance">
+        <button type="submit">Add Student</button>
+    </form>
+
+    <footer>
+        Programmer: Andrei Lawrence Bael | Student ID: 23-0397-955
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
